@@ -3,7 +3,7 @@
 </div>
 
 <h1>
-  $\texttt{Greetings! I am }
+  $\texttt{Hi there! This is }
    \textcolor{#FF0000}{\texttt{K}}
    \textcolor{#006400}{\texttt{h}}
    \textcolor{#FF0000}{\texttt{o}}
