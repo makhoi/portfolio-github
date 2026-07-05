@@ -3,7 +3,7 @@
 </div>
 
 <h1>
-  $\texttt{Hi there! This is }
+  $\texttt{Hello! I am }
    \textcolor{#FF0000}{\texttt{K}}
    \textcolor{#006400}{\texttt{h}}
    \textcolor{#FF0000}{\texttt{o}}
@@ -15,7 +15,7 @@
 
 
 ## Introduce myself
-- I am a Senior Year Computer Science student at Drexel University with a focus on Software Engineering and Artificial Intelligence(AI)/Machine Learning (ML)
+- I am a Senior Year Computer Science student at Drexel University with a focus on Software Engineering.
 - Currently I'm working as a contractor for Stealth AI to build an app verifying trading sport cards. I'm also working as a Course Assitant for Software Engineer class at Drexel College of Computing and Informatics.
 - I interned at MoMo (M_services) and Customized Energy Solutions (CES), worked on full stack development, ML engineering, and data analysts roles.
 - I am looking to work on Full-stack, Machine Learning, Computer Vision projects, etc.
